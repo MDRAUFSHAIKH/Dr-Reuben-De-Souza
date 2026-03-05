@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Reuben De Sousa - Cosmetic Surgeon in Goa",
+  "description": "Premium cosmetic and plastic surgery website for Dr. Reuben De Sousa, Board Certified Plastic Surgeon in Panaji, Goa.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
